@@ -314,9 +314,7 @@ Potential future work (not represented as completed functionality):
 
 ## Attribution
 
-- **Upstream project author:** Fariya Rafat — [GitHub](https://github.com/FariyaRafat)
-- **Upstream repository:** [enterprise-ai-agent-platform](https://github.com/FariyaRafat/enterprise-ai-agent-platform)
-- **Fork maintainer / additional contributor:** Md Kaif — [GitHub](https://github.com/mdkaif0611)
+- **Upstream project author:** MD KAIF
 
 The upstream MIT license and copyright notice are retained. See [LICENSE](LICENSE).
 
